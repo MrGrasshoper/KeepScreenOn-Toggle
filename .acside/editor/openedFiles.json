@@ -1,0 +1,185 @@
+{
+  "allFiles": [
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjectsrtttttty/Ktogel/.gradle/9.0.0/fileHashes/fileHashes.lock",
+      "selection": {
+        "end": {
+          "column": 0,
+          "index": 0,
+          "line": 0
+        },
+        "start": {
+          "column": 0,
+          "index": 0,
+          "line": 0
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjectsrtttttty/Ktogel/app/src/main/AndroidManifest.xml",
+      "selection": {
+        "end": {
+          "column": 11,
+          "index": 1741,
+          "line": 46
+        },
+        "start": {
+          "column": 11,
+          "index": 1741,
+          "line": 46
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjectsrtttttty/Ktogel/app/src/main/java/com/ktogel/MainActivity.java",
+      "selection": {
+        "end": {
+          "column": 0,
+          "index": 3621,
+          "line": 109
+        },
+        "start": {
+          "column": 0,
+          "index": 3621,
+          "line": 109
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjectsrtttttty/Ktogel/app/src/main/java/com/ktogel/service/KtogelTileService.java",
+      "selection": {
+        "end": {
+          "column": 1,
+          "index": 4765,
+          "line": 156
+        },
+        "start": {
+          "column": 1,
+          "index": 4765,
+          "line": 156
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjectsrtttttty/Ktogel/app/src/main/java/com/ktogel/service/WakeLockService.java",
+      "selection": {
+        "end": {
+          "column": 1,
+          "index": 4912,
+          "line": 156
+        },
+        "start": {
+          "column": 1,
+          "index": 4912,
+          "line": 156
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjectsrtttttty/Ktogel/app/src/main/res/layout/activity_main.xml",
+      "selection": {
+        "end": {
+          "column": 0,
+          "index": 4239,
+          "line": 115
+        },
+        "start": {
+          "column": 0,
+          "index": 4239,
+          "line": 115
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjectsrtttttty/Ktogel/app/build.gradle",
+      "selection": {
+        "end": {
+          "column": 17,
+          "index": 174,
+          "line": 10
+        },
+        "start": {
+          "column": 17,
+          "index": 174,
+          "line": 10
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjectsrtttttty/Ktogel/app/src/main/res/drawable/ic_tile_5m.xml",
+      "selection": {
+        "end": {
+          "column": 0,
+          "index": 0,
+          "line": 0
+        },
+        "start": {
+          "column": 0,
+          "index": 0,
+          "line": 0
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjectsrtttttty/Ktogel/app/src/main/res/drawable/ic_tile_off.xml",
+      "selection": {
+        "end": {
+          "column": 9,
+          "index": 534,
+          "line": 9
+        },
+        "start": {
+          "column": 9,
+          "index": 534,
+          "line": 9
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjectsrtttttty/Ktogel/app/src/main/res/drawable/ic_launcher_foreground.xml",
+      "selection": {
+        "end": {
+          "column": 9,
+          "index": 511,
+          "line": 9
+        },
+        "start": {
+          "column": 0,
+          "index": 0,
+          "line": 0
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjectsrtttttty/Ktogel/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "selection": {
+        "end": {
+          "column": 0,
+          "index": 0,
+          "line": 0
+        },
+        "start": {
+          "column": 0,
+          "index": 0,
+          "line": 0
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjectsrtttttty/Ktogel/app/src/main/res/drawable-v24/ic_launcher_foreground.xml",
+      "selection": {
+        "end": {
+          "column": 9,
+          "index": 511,
+          "line": 9
+        },
+        "start": {
+          "column": 9,
+          "index": 511,
+          "line": 9
+        }
+      }
+    }
+  ],
+  "selectedFile": "/storage/emulated/0/AndroidIDEProjectsrtttttty/Ktogel/app/src/main/res/drawable-v24/ic_launcher_foreground.xml"
+}

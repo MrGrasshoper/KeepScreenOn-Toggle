@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Ktogel</string>
+    <string name="tile_label">Ktogel</string>
+    <string name="tile_off">Ktogel - Off</string>
+    <string name="tile_5m">Ktogel - 5m</string>
+    <string name="tile_10m">Ktogel - 10m</string>
+    <string name="tile_30m">Ktogel - 30m</string>
+    <string name="tile_1h">Ktogel - 1h</string>
+</resources>
